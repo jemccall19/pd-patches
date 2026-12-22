@@ -1,0 +1,13 @@
+#N canvas 827 239 734 565 12;
+#X obj 815 123 adc~ 1;
+#X obj 815 447 dac~;
+#X obj 626 222 delwrite~ buffer 2000;
+#X obj 626 284 delread~ buffer 200;
+#X obj 564 339 *~ 0.5;
+#X connect 0 0 1 0;
+#X connect 0 0 1 1;
+#X connect 0 0 2 0;
+#X connect 3 0 4 0;
+#X connect 4 0 1 0;
+#X connect 4 0 1 1;
+#X connect 4 0 2 0;
